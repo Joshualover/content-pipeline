@@ -1,0 +1,17 @@
+{
+  "functions": {
+    "schema": "./convex/schema.ts",
+    "queries": {
+      "listProjects": "./convex/projects.ts:listProjects",
+      "getProject": "./convex/projects.ts:getProject",
+      "getProjectsByStage": "./convex/projects.ts:getProjectsByStage"
+    },
+    "mutations": {
+      "createProject": "./convex/projects.ts:createProject",
+      "updateProject": "./convex/projects.ts:updateProject",
+      "deleteProject": "./convex/projects.ts:deleteProject",
+      "addImage": "./convex/projects.ts:addImage",
+      "removeImage": "./convex/projects.ts:removeImage"
+    }
+  }
+}
